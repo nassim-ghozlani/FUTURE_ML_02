@@ -1,0 +1,12 @@
+# Data (don't commit the raw dataset)
+data/*.csv
+
+# Models & generated outputs (optional — keep if you want them in the repo)
+models/*.joblib
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
